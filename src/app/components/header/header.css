@@ -1,0 +1,116 @@
+.app-header {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #2563eb;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4b5563;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a.active {
+  color: #2563eb;
+}
+
+.badge {
+  background: #ef4444;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  margin-left: 4px;
+}
+
+.dark-toggle {
+  background: #f3f4f6;
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.dark-toggle:hover {
+  transform: scale(1.1);
+}
+.theme-toggle {
+  background: #f1f5f9;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-left: 15px;
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Ila knti f dark mode, beddel l-lon dial l-bouton hta huwa */
+body.dark-mode .theme-toggle {
+  background: #334155;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Space bin les liens */
+}
+
+.dark-toggle {
+  background: #f1f5f9;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.dark-toggle:hover {
+  background: #e2e8f0;
+  transform: scale(1.1);
+}
+
+/* Style bach l-bouton hta huwa i-t-beddel f dark mode */
+body.dark-mode .dark-toggle {
+  background: #334155;
+}

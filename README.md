@@ -1,59 +1,33 @@
-# ShopApp
+# 🛒 ShopApp - Mini Boutique en Ligne (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+Bienvenue dans le projet **ShopApp**, une application e-commerce moderne développée avec **Angular 17+** dans le cadre du TP N3 à l'ENS Meknès.
 
-## Development server
+## 🚀 Objectifs du TP
+Ce projet permet de mettre en pratique des concepts avancés d'Angular :
+* **Signals** : Gestion d'état réactive (Cart items, total price).
+* **Interceptors** : Gestion centralisée des requêtes HTTP et des erreurs.
+* **Pipes Personnalisés** : Formatage des prix en MAD et manipulation de texte.
 
-To start a local development server, run:
+## 🛠️ Stack Technique
+* **Framework :** Angular 17/18
+* **Data Source :** Fake Store API
+* **State Management :** Signals (`signal`, `computed`, `effect`)
+* **Styling :** CSS / Bootstrap
 
-```bash
-ng serve
-```
+## 📸 Aperçu de l'Application (Screenshots)
+> **Note :** Pour afficher vos captures d'écran, remplacez les liens ci-dessous.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 1. Liste des Produits
+![Interface Boutique](https://via.placeholder.com/800x400?text=Ma+Capture+Home)
 
-## Code scaffolding
+### 2. Gestion du Panier
+![Panier View](https://via.placeholder.com/800x400?text=Ma+Capture+Cart)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 📝 Rapport Technique
+L'application utilise un **CartService** centralisé. Grâce aux `Signals`, chaque ajout au panier met à jour instantanément le compteur dans le `Header` et le prix total, sans avoir besoin de rafraîchir manuellement la vue. L'**Interceptor** log chaque requête vers l'API, facilitant ainsi le debugging.
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+**Module :** Développement Web  
+**Enseignant :** Pr. ABDELLAOUI  
+**Réalisé par :** LAMRANI YASSIR  
+**Établissement :** ENS Meknès

@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+/* 1. Hadu l-alwan l-3adiyin (Light Mode) */
+:root {
+  --bg-color: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --border-color: #e2e8f0;
+}
+
+/* 2. Hadu l-alwan facher k-t-t-zad class .dark-mode f l-body */
+body.dark-mode {
+  --bg-color: #0f172a;       /* Noir/Bleu foncé */
+  --card-bg: #1e293b;        /* Gris foncé dial les cards */
+  --text-color: #f8fafc;     /* Blanc dial l-ketba */
+  --border-color: #334155;
+}
+
+/* 3. Applicqui l-alwan 3la l-body */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+  margin: 0;
+  font-family: sans-serif;
+}
